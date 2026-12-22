@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12372a">
+  <meta name="description" content="Check property tax, estimate dues, and share feedback with the Digital House Tax Assistant.">
+  <title>Digital House Tax Assistant | 1BCP308</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./config.js"></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-lang="skipLink">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#main" aria-label="House Tax home" data-lang-aria-label="brandHomeAria">
+        <span class="brand-mark" aria-hidden="true">HT</span>
+        <span class="brand-copy">
+          <strong data-lang="brandName">House Tax</strong>
+          <small data-lang="brandSubtitle">Digital Assistant</small>
+        </span>
+      </a>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Kannada" data-lang="languageButton">ಕನ್ನಡ</button>
+      <nav class="section-nav" aria-label="Main navigation" data-lang-aria-label="mainNavigation">
+        <a href="#checklist" data-lang="navChecklist">Property check</a>
+        <a href="#calculator" data-lang="navCalculator">Tax estimate</a>
+        <a href="#guide" data-lang="navGuide">How it works</a>
+        <a href="#survey" data-lang="navSurvey">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow" data-lang="heroEyebrow">Municipal self-service · 1BCP308</p>
+        <h1 id="hero-title" data-lang="heroTitle">Your house tax, made simpler.</h1>
+        <p class="hero-description" data-lang="heroDescription">Check your property, estimate your tax, and get clear next steps — all in one place.</p>
+        <ol class="steps" aria-label="Three steps" data-lang-aria-label="threeSteps">
+          <li>
+            <a class="step-card" href="#checklist">
+              <span class="step-number">01</span>
+              <span class="step-title" data-lang="stepOne">Check your property</span>
+              <span class="step-note" data-lang="stepOneNote">Review your current dues</span>
+            </a>
+          </li>
+          <li>
+            <a class="step-card" href="#calculator">
+              <span class="step-number">02</span>
+              <span class="step-title" data-lang="stepTwo">Estimate your tax</span>
+              <span class="step-note" data-lang="stepTwoNote">See rebates or penalties</span>
+            </a>
+          </li>
+          <li>
+            <a class="step-card" href="#survey">
+              <span class="step-number">03</span>
+              <span class="step-title" data-lang="stepThree">Share feedback</span>
+              <span class="step-note" data-lang="stepThreeNote">Help improve the service</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="content-section" id="checklist" aria-labelledby="checklist-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="checklistEyebrow">Step 1 · Property services</p>
+        <h2 id="checklist-title" data-lang="checklistTitle">Check your property</h2>
+        <p data-lang="checklistDescription">Use your property ID to review dues and prepare a payment receipt.</p>
+      </div>
+      <div class="checklist-overview">
+        <article class="card readiness-card">
+          <div class="readiness-heading">
+            <h3 id="readiness-title" data-lang="readinessTitle">Readiness checklist</h3>
+            <span id="readiness-status" aria-live="polite">1 of 4 steps ready</span>
+          </div>
+          <progress class="readiness-progress" id="readiness-progress" max="4" value="1" aria-labelledby="readiness-title" aria-describedby="readiness-status">1 of 4 steps ready</progress>
+          <ol class="readiness-list">
+            <li class="readiness-item" id="ready-property-id">
+              <span class="readiness-mark" aria-hidden="true"></span>
+              <span data-lang="readyPropertyId">Enter a valid property ID</span>
+            </li>
+            <li class="readiness-item" id="ready-property-details">
+              <span class="readiness-mark" aria-hidden="true"></span>
+              <span data-lang="readyPropertyDetails">Confirm property details</span>
+            </li>
+            <li class="readiness-item" id="ready-tax-estimate">
+              <span class="readiness-mark" aria-hidden="true"></span>
+              <span data-lang="readyTaxEstimate">Review the tax estimate</span>
+            </li>
+            <li class="readiness-item" id="ready-payment-receipt">
+              <span class="readiness-mark" aria-hidden="true"></span>
+              <span data-lang="readyPaymentReceipt">Generate a payment receipt</span>
+            </li>
+          </ol>
+        </article>
+        <figure class="card pid-guide" aria-labelledby="pid-guide-title">
+          <figcaption id="pid-guide-title" data-lang="pidGuideTitle">Where to find your property ID</figcaption>
+          <div class="pid-example" aria-label="Sample municipal tax receipt" data-lang-aria-label="pidReceiptAria">
+            <div class="pid-paper-heading">
+              <span class="pid-seal" aria-hidden="true">HT</span>
+              <span data-lang="pidNoticeTitle">Municipal property tax notice</span>
+            </div>
+            <div class="pid-paper-row"><span data-lang="pidWardLabel">Ward</span><strong>04</strong></div>
+            <div class="pid-highlight">
+              <span data-lang="propertyIdLabel">Property ID</span>
+              <strong>HT-1001</strong>
+            </div>
+            <div class="pid-paper-row"><span data-lang="pidPeriodLabel">Tax year</span><strong>2026–27</strong></div>
+            <div class="pid-paper-row"><span data-lang="amountLabel">Amount (₹)</span><strong>8,400</strong></div>
+            <p class="pid-callout"><span aria-hidden="true">↑</span><span data-lang="pidGuideNote">Enter the highlighted ID above.</span></p>
+          </div>
+        </figure>
+      </div>
+      <div class="service-grid">
+        <article class="card property-card">
+          <h3 data-lang="propertyLookupTitle">Find property dues</h3>
+          <form id="lookup-form" novalidate>
+            <label for="property-id" data-lang="propertyIdLabel">Property ID</label>
+            <div class="inline-field">
+              <input id="property-id" name="propertyId" value="HT-1001" maxlength="7" pattern="HT-[0-9]{4}" aria-describedby="lookup-message" required>
+              <button type="submit" data-lang="checkDuesButton">Check dues</button>
+            </div>
+            <p class="message" id="lookup-message" role="status" aria-live="polite"></p>
+          </form>
+          <div class="property-summary">
+            <p class="eyebrow" data-lang="selectedProperty">Selected property</p>
+            <h4 id="property-address">12 Lake Road</h4>
+            <dl>
+              <div><dt data-lang="propertyIdLabel">Property ID</dt><dd id="property-id-value">HT-1001</dd></div>
+              <div><dt data-lang="propertyTypeLabel">Property type</dt><dd id="property-type">Residential</dd></div>
+              <div><dt data-lang="areaLabel">Built-up area</dt><dd id="property-area">1,200 sq ft</dd></div>
+            </dl>
+            <p class="due-total"><span data-lang="annualDue">Annual tax due</span><strong id="annual-due">₹8,400</strong></p>
+            <p class="due-note" id="half-year-due">₹4,200 due half-yearly</p>
+          </div>
+        </article>
+
+        <article class="card payment-card">
+          <h3 data-lang="paymentTitle">Prepare payment receipt</h3>
+          <p class="card-intro" data-lang="paymentDescription">Enter an amount up to the tax due for your selected period.</p>
+          <form id="payment-form" novalidate>
+            <label for="payment-property" data-lang="propertyIdLabel">Property ID</label>
+            <input id="payment-property" name="propertyId" value="HT-1001" maxlength="7" pattern="HT-[0-9]{4}" required>
+            <label for="payment-period" data-lang="paymentPeriodLabel">Payment period</label>
+            <select id="payment-period" name="period">
+              <option value="Annual" data-lang="annualOption">Annual</option>
+              <option value="Half-year" data-lang="halfYearOption">Half-year</option>
+            </select>
+            <label for="payment-amount" data-lang="amountLabel">Amount (₹)</label>
+            <input id="payment-amount" name="amount" type="number" min="1" max="10000000" value="8400" required>
+            <button type="submit" data-lang="receiptButton">Generate receipt</button>
+            <p class="message" id="payment-message" role="status" aria-live="polite"></p>
+          </form>
+          <div class="receipt" aria-live="polite">
+            <p class="eyebrow" data-lang="receiptTitle">Payment receipt</p>
+            <strong id="receipt-id" data-lang="noReceipt">No payment yet</strong>
+            <dl>
+              <div><dt data-lang="propertyIdLabel">Property ID</dt><dd id="receipt-property">—</dd></div>
+              <div><dt data-lang="paymentPeriodLabel">Payment period</dt><dd id="receipt-period">—</dd></div>
+              <div><dt data-lang="amountLabel">Amount (₹)</dt><dd id="receipt-amount">—</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-tint" id="calculator" aria-labelledby="calculator-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="calculatorEyebrow">Step 2 · Tax estimator</p>
+        <h2 id="calculator-title" data-lang="calculatorTitle">Estimate your house tax</h2>
+        <p data-lang="calculatorDescription">Enter your base tax and financial-year month to see the rebate or overdue penalty.</p>
+      </div>
+      <div class="service-grid calculator-grid">
+        <form class="card form-card" id="calculator-form" novalidate>
+          <label for="calc-area" data-lang="areaLabel">Built-up area (sq ft)</label>
+          <input id="calc-area" name="area" type="number" min="1" max="100000" step="1" value="1200" required>
+          <label for="calc-type" data-lang="propertyTypeLabel">Property type</label>
+          <select id="calc-type" name="propertyType">
+            <option value="Residential" data-lang="residentialOption">Residential</option>
+            <option value="Commercial" data-lang="commercialOption">Commercial</option>
+          </select>
+          <label for="calc-tax" data-lang="baseTaxLabel">Base tax (₹)</label>
+          <input id="calc-tax" name="baseTax" type="number" min="0" max="100000000" step="0.01" value="8400" required>
+          <label for="calc-month" data-lang="financialMonthLabel">Month in financial year</label>
+          <select id="calc-month" name="month">
+            <option value="1" data-lang="monthApril">April</option>
+            <option value="2" data-lang="monthMay">May</option>
+            <option value="3" data-lang="monthJune">June</option>
+            <option value="4" data-lang="monthJuly">July</option>
+            <option value="5" data-lang="monthAugust">August</option>
+            <option value="6" data-lang="monthSeptember">September</option>
+            <option value="7" data-lang="monthOctober">October</option>
+            <option value="8" data-lang="monthNovember">November</option>
+            <option value="9" data-lang="monthDecember">December</option>
+            <option value="10" data-lang="monthJanuary">January</option>
+            <option value="11" data-lang="monthFebruary">February</option>
+            <option value="12" data-lang="monthMarch">March</option>
+          </select>
+          <p class="field-note" data-lang="financialMonthNote">April is month 1; March is month 12.</p>
+          <button type="submit" data-lang="estimateButton">Calculate estimate</button>
+          <p class="message" id="calculator-message" role="status" aria-live="polite"></p>
+        </form>
+        <article class="card estimate-card" aria-live="polite">
+          <p class="eyebrow" data-lang="estimateResult">Estimate breakdown</p>
+          <p class="estimate-total"><span data-lang="totalTaxLabel">Total tax</span><strong id="estimated-total">—</strong></p>
+          <dl>
+            <div><dt data-lang="baseTaxLabel">Base tax</dt><dd id="estimated-base">—</dd></div>
+            <div><dt data-lang="rebateLabel">Early payment rebate</dt><dd id="estimated-rebate">—</dd></div>
+            <div><dt data-lang="penaltyLabel">Overdue penalty</dt><dd id="estimated-penalty">—</dd></div>
+          </dl>
+          <p class="field-note" data-lang="estimatePolicyNote">Rebate: 5% in April–May. Penalty: 2% per overdue month after June.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="guide" aria-labelledby="guide-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="guideEyebrow">A clear path</p>
+        <h2 id="guide-title" data-lang="guideTitle">How it works</h2>
+        <p data-lang="guideDescription">Complete the steps at your own pace. Your feedback helps us improve.</p>
+      </div>
+      <ol class="guide-list">
+        <li class="guide-card">
+          <span class="step-number">01</span>
+          <h3 data-lang="guideOneTitle">Find your property ID</h3>
+          <p data-lang="guideOneDescription">Locate the ID highlighted on your municipal tax notice. The sample service accepts IDs in HT-0000 format.</p>
+        </li>
+        <li class="guide-card">
+          <span class="step-number">02</span>
+          <h3 data-lang="guideTwoTitle">Check your dues</h3>
+          <p data-lang="guideTwoDescription">Enter the property ID to see the registered sample address, property type, and annual dues.</p>
+        </li>
+        <li class="guide-card">
+          <span class="step-number">03</span>
+          <h3 data-lang="guideThreeTitle">Estimate the tax</h3>
+          <p data-lang="guideThreeDescription">Enter the base tax and financial-year month to see the early-payment rebate or overdue penalty.</p>
+        </li>
+        <li class="guide-card">
+          <span class="step-number">04</span>
+          <h3 data-lang="guideFourTitle">Prepare a receipt</h3>
+          <p data-lang="guideFourDescription">Choose a period and amount to generate a demo receipt. This assistant does not process a real payment.</p>
+        </li>
+        <li class="guide-card">
+          <span class="step-number">05</span>
+          <h3 data-lang="guideFiveTitle">Share feedback</h3>
+          <p data-lang="guideFiveDescription">Complete the short field survey. It asks for ward and service feedback, not personal or payment details.</p>
+        </li>
+      </ol>
+      <div class="troubleshooting">
+        <h3 data-lang="troubleshootingTitle">Troubleshooting</h3>
+        <details>
+          <summary data-lang="troubleIdQuestion">Why can’t I find my property?</summary>
+          <p data-lang="troubleIdAnswer">Use a valid HT-0000 ID. This demonstration includes sample properties HT-1001, HT-1002, and HT-1003.</p>
+        </details>
+        <details>
+          <summary data-lang="troubleEstimateQuestion">Why does my estimate include a rebate or penalty?</summary>
+          <p data-lang="troubleEstimateAnswer">The sample policy gives a 5% rebate in April and May, then adds a 2% penalty for each month after June.</p>
+        </details>
+        <details>
+          <summary data-lang="troublePaymentQuestion">Does the receipt confirm an actual payment?</summary>
+          <p data-lang="troublePaymentAnswer">No. This demo creates a sample receipt only and does not connect to a bank or payment provider.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="content-section section-tint" id="survey" aria-labelledby="survey-title">
+      <div class="section-heading">
+        <p class="eyebrow" data-lang="stepThreeEyebrow">Step 3 · Your voice matters</p>
+        <h2 id="survey-title" data-lang="surveyTitle">Share your feedback</h2>
+        <p data-lang="surveyDescription">Help improve the house tax service with a short, anonymous survey.</p>
+      </div>
+      <div class="survey-dashboard">
+        <div class="survey-dashboard-heading">
+          <h3 data-lang="surveyKpiTitle">Field survey overview</h3>
+          <a class="download-link" href="/api/surveys.csv" download data-lang="surveyCsvButton">Download CSV</a>
+        </div>
+        <div class="kpi-grid" aria-live="polite">
+          <article class="kpi-card">
+            <span data-lang="surveyCountLabel">Survey responses</span>
+            <strong id="survey-count">0</strong>
+          </article>
+          <article class="kpi-card">
+            <span data-lang="surveyMinutesLabel">Average minutes</span>
+            <strong id="survey-average-minutes">—</strong>
+          </article>
+          <article class="kpi-card">
+            <span data-lang="surveyRatingLabel">Average rating</span>
+            <strong id="survey-average-rating">—</strong>
+          </article>
+          <article class="kpi-card">
+            <span data-lang="surveyAdoptionLabel">Task completion adoption</span>
+            <strong id="survey-adoption">0%</strong>
+          </article>
+        </div>
+        <p class="message" id="survey-stats-message" role="status" aria-live="polite"></p>
+      </div>
+      <form class="card survey-form" id="survey-form" novalidate>
+        <div class="survey-fields">
+          <div>
+            <label for="survey-ward" data-lang="wardLabel">Ward</label>
+            <input id="survey-ward" name="ward" type="text" maxlength="80" placeholder="For example, Ward 4" data-lang-placeholder="wardPlaceholder" required>
+          </div>
+          <div>
+            <label for="survey-user-type" data-lang="userTypeLabel">You are a</label>
+            <select id="survey-user-type" name="userType" required>
+              <option value="Resident" data-lang="residentOption">Resident</option>
+              <option value="Property owner" data-lang="ownerOption">Property owner</option>
+              <option value="Tenant" data-lang="tenantOption">Tenant</option>
+              <option value="Other" data-lang="otherOption">Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="survey-duration" data-lang="durationLabel">Time spent (minutes)</label>
+            <input id="survey-duration" name="durationMins" type="number" min="0" max="10080" step="1" value="5" required>
+          </div>
+          <div>
+            <label for="survey-rating" data-lang="ratingLabel">Overall rating</label>
+            <select id="survey-rating" name="rating" required>
+              <option value="5" data-lang="ratingFive">5 — Excellent</option>
+              <option value="4" data-lang="ratingFour">4 — Good</option>
+              <option value="3" data-lang="ratingThree">3 — Okay</option>
+              <option value="2" data-lang="ratingTwo">2 — Poor</option>
+              <option value="1" data-lang="ratingOne">1 — Very poor</option>
+            </select>
+          </div>
+        </div>
+        <label class="checkbox-field" for="survey-completed">
+          <input id="survey-completed" name="completed" type="checkbox" checked>
+          <span data-lang="completedLabel">I completed the service task</span>
+        </label>
+        <button type="submit" data-lang="surveyButton">Submit feedback</button>
+        <p class="message" id="survey-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-lang="footerName">Digital House Tax Assistant</span>
+    <span data-lang="footerProject">Municipal services · 1BCP308</span>
+  </footer>
+</body>
+</html>
